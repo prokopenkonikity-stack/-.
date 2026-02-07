@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Вопрос</title>
+<style>
+body {
+  font-family: Arial;
+  text-align: center;
+  margin-top: 100px;
+  background-color: #ffe6f0;
+}
+button {
+  font-size: 22px;
+  padding: 12px 24px;
+  margin: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Будем ли мы целоваться на первой встрече? 💋</h1>
+
+<button onclick="answer('Да')">Да</button>
+<button onclick="answer('Нет')">Нет</button>
+
+<p id="result" style="font-size: 24px;"></p>
+
+<script>
+function answer(choice) {
+  document.getElementById("result").innerText = "Ответ: " + choice;
+}
+</script>
+
+</body>
+</html>
